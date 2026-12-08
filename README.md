@@ -47,7 +47,8 @@ Requires Python 3 (standard library only — no packages to install). Both scrip
 
 - The structure specification was authored by **Yuji Marutani** and locked section by section (Intro / Verse / Pre-Chorus / Chorus / Bridge-Vamp / Outro) through the **X-THREAD-SECTION-LOCK-001** process on **2026-12-08**: each section was sent, confirmed as "locked" by the counterpart, and only then assembled.
 - The generator and the verifier were written by the **Muse execution seat** (the assistant's file/execution role in the author's multi-AI workflow), and the original generation and verification runs were also performed by that same seat.
-- That last point is stated plainly: the verifier is a separate program with its own parser, but generation and verification were **not** performed by independent parties. This bundle exists precisely so that the checks do not have to be taken on trust — anyone can re-run them, which is the only sense in which the result is independently verifiable.
+- That last point is stated plainly: the verifier is a separate program with its own parser, but generation and verification were **not** performed by independent parties. This bundle exists precisely so that the checks do not have to be taken on trust — anyone can re-run them. The bundle is designed to support independent third-party reproduction and verification.
+- The structure specification was authored by Yuji Marutani; the archival note “generator unconfirmed” refers only to the unverified originating seat of the pasted source document, not to the authorship of the specification.
 
 ## Date
 
